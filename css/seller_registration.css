@@ -1,0 +1,169 @@
+/* seller_registration.css */
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+form {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+fieldset {
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+legend {
+    color: green;
+    border: 1px solid green;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+input[type="date"] {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+input[type="radio"] {
+    margin-right: 5px;
+}
+
+input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+/* Make radio button labels inline */
+label[for="owner"],
+label[for="manager"],
+label[for="other"] {
+    display: inline;
+    margin-left: 5px;
+    margin-right: 15px;
+    font-weight: normal;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background: #45a049;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+}
+
+.success {
+    color: green;
+    text-align: center;
+    padding: 10px;
+    background: #e6ffe6;
+    border: 1px solid #a3e8a3;
+    border-radius: 4px;
+    margin: 10px 0;
+}
+/* Form links styling */
+.form-links {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.form-link {
+    display: block;
+    margin: 10px 0;
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.form-link:hover {
+    text-decoration: underline;
+}
+
+/* If you prefer buttons instead of links */
+.form-button {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #f0f0f0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    color: #333;
+    text-decoration: none;
+    margin: 5px;
+}
+
+.form-button:hover {
+    background: #e0e0e0;
+}
+/* ADMIN SPECIFIC STYLES */
+.login-form {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 5px;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+}
+
+.admin-table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+}
+
+.admin-table th, .admin-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.admin-table th {
+    background-color: #f2f2f2;
+}
+
+.logout-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 8px 15px;
+    background: #f44336;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
